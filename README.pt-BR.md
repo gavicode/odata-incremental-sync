@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/cover.png" alt="odata-incremental-sync · Verde Terminal cover" width="100%" />
+</p>
+
 # odata-incremental-sync
 
 [![CI](https://github.com/gavicoding/odata-incremental-sync/actions/workflows/ci.yml/badge.svg)](https://github.com/gavicoding/odata-incremental-sync/actions/workflows/ci.yml)
