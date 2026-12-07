@@ -4,7 +4,7 @@
 
 # odata-incremental-sync
 
-[![CI](https://github.com/gavicoding/odata-incremental-sync/actions/workflows/ci.yml/badge.svg)](https://github.com/gavicoding/odata-incremental-sync/actions/workflows/ci.yml)
+[![CI](https://github.com/gavicode/odata-incremental-sync/actions/workflows/ci.yml/badge.svg)](https://github.com/gavicode/odata-incremental-sync/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.10%20to%203.13-blue)
 ![Databases](https://img.shields.io/badge/tested%20on-MySQL%208%20%7C%20PostgreSQL%2016%20%7C%20SQLite-informational)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
@@ -35,9 +35,9 @@ This library fixes each of those with small, tested pieces.
 Requires Python 3.10 or newer.
 
 ```bash
-pip install "odata-incremental-sync @ git+https://github.com/gavicoding/odata-incremental-sync.git"
+pip install "odata-incremental-sync @ git+https://github.com/gavicode/odata-incremental-sync.git"
 # with database drivers:
-pip install "odata-incremental-sync[mysql,postgres] @ git+https://github.com/gavicoding/odata-incremental-sync.git"
+pip install "odata-incremental-sync[mysql,postgres] @ git+https://github.com/gavicode/odata-incremental-sync.git"
 ```
 
 ## Usage

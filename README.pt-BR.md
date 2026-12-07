@@ -4,7 +4,7 @@
 
 # odata-incremental-sync
 
-[![CI](https://github.com/gavicoding/odata-incremental-sync/actions/workflows/ci.yml/badge.svg)](https://github.com/gavicoding/odata-incremental-sync/actions/workflows/ci.yml)
+[![CI](https://github.com/gavicode/odata-incremental-sync/actions/workflows/ci.yml/badge.svg)](https://github.com/gavicode/odata-incremental-sync/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.10%20a%203.13-blue)
 ![Bancos](https://img.shields.io/badge/testado%20em-MySQL%208%20%7C%20PostgreSQL%2016%20%7C%20SQLite-informational)
 [![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-green)](LICENSE)
@@ -36,9 +36,9 @@ Esta biblioteca resolve cada um desses pontos com peças pequenas e testadas.
 Precisa do Python 3.10 ou mais novo.
 
 ```bash
-pip install "odata-incremental-sync @ git+https://github.com/gavicoding/odata-incremental-sync.git"
+pip install "odata-incremental-sync @ git+https://github.com/gavicode/odata-incremental-sync.git"
 # com os drivers de banco:
-pip install "odata-incremental-sync[mysql,postgres] @ git+https://github.com/gavicoding/odata-incremental-sync.git"
+pip install "odata-incremental-sync[mysql,postgres] @ git+https://github.com/gavicode/odata-incremental-sync.git"
 ```
 
 ## Uso
